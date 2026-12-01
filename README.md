@@ -68,8 +68,6 @@ Die App ist eine **einzelne EXE** (Runtime eingebaut), meldet sich per Twitch-Lo
 - **Tools laden sich selbst** – `streamlink` und `mpv` werden beim ersten Stream heruntergeladen.
 - **🎁 Sub-Chance** *(optional, standardmäßig aus)* – geöffnete Streams laufen zusätzlich unsichtbar als Twitch-Seite mit, damit du bei verschenkten Subs mitgezählt werden kannst.
 
-> Alle Funktionen im Detail: [docs/DETAILS.md](docs/DETAILS.md)
-
 ## 📦 Installation
 
 1. Auf der Seite [**Releases**](https://github.com/SchneiderStack/StackBrowser/releases/latest) die Datei **`StackBrowser.exe`** herunterladen.
@@ -156,18 +154,6 @@ Der Login-Token bleibt lokal auf deinem Rechner. Die App spricht mit diesen Dien
 | `recent-messages.robotty.de` | Nachrichten-Verlauf beim Beitreten | Channel-Name (abschaltbar: `History`) |
 | `api.ivr.fi` | Follow-Dauer in der Nutzerkarte (für Nicht-Mods) | Nutzername + Channel |
 | GitHub | Update-Prüfung, Download von `streamlink` und `mpv` | – |
-
-## 🔧 Selbst bauen
-
-```powershell
-git clone https://github.com/SchneiderStack/StackBrowser.git
-cd StackBrowser
-
-dotnet run                  # Debug-Build starten
-dotnet publish -c Release   # einzelne EXE → bin\Release\net8.0-windows\win-x64\publish\
-```
-
-Benötigt wird das **.NET 8 SDK**. Release-Ablauf und Hilfe bei Problemen: [RELEASE.md](RELEASE.md).
 
 <details>
 <summary>Projektstruktur</summary>
