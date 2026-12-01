@@ -43,7 +43,7 @@ Die App ist eine **einzelne EXE** (Runtime eingebaut), meldet sich per Twitch-Lo
 - **Pop-out-Fenster** – jeden Stream in ein eigenes Fenster lösen, optional **📌 immer im Vordergrund**.
 - **Live-Liste** – deine gefolgten Kanäle, die gerade live sind, mit Zuschauerzahl, Spiel und **🤝 Shared-Chat-Partnern**.
 - **ℹ Stream-Infos** – Spiel, Titel, Zuschauer, Laufzeit und Sprache unter dem Video.
-- **🎬 Clips** – per Knopfdruck erstellen; der Link landet direkt in der Zwischenablage.
+- **🎬 Clips** – per Knopfdruck erstellen; der Link landet direkt in der Zwischenablage & öffnet sich im StackBrowser die Clip Bearbeitung.
 - **Raid-Autofolgen** – wird ein Stream beendet, wartet die App auf das Raid-Ziel und folgt automatisch.
 
 ### 💬 Chat
