@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="twitch_browser_app_icon.ico" alt="StackBrowser" width="96" height="96">
+<img src="stackbrowser_app_banner.png" alt="StackBrowser" width="1376" height="768">
 
 # StackBrowser
 
